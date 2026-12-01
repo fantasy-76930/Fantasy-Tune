@@ -1,8 +1,9 @@
-const CACHE_NAME = "fantasy-tune-v65";
+const CACHE_NAME = "fantasy-tune-v66";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./articles.html",
+  "./articles/2026-12-01-zou-ba.html",
   "./articles/2026-10-03-my-one-and-only-love.html",
   "./articles/2026-08-23-zhuangzi-journey.html",
   "./articles/2026-08-01-summer-sea.html",
@@ -29,6 +30,16 @@ const APP_SHELL = [
   "./assets/icon-512.png",
   "./assets/og-image.png",
   "./assets/og-winter-nocturne.jpg",
+  "./assets/article-2026-12-01-zou-ba-01.webp",
+  "./assets/article-2026-12-01-zou-ba-02.webp",
+  "./assets/article-2026-12-01-zou-ba-03.webp",
+  "./assets/article-2026-12-01-zou-ba-04.webp",
+  "./assets/article-2026-12-01-zou-ba-05.webp",
+  "./assets/article-2026-12-01-zou-ba-06.webp",
+  "./assets/article-2026-12-01-zou-ba-07.webp",
+  "./assets/article-2026-12-01-zou-ba-08.webp",
+  "./assets/article-2026-12-01-zou-ba-09.webp",
+  "./assets/article-2026-12-01-zou-ba-10.webp",
   "./assets/article-2026-08-01-summer-sea-01.webp",
   "./assets/article-2026-08-23-zhuangzi-01.webp",
   "./assets/article-2026-10-03-my-one-and-only-love-01.webp",
