@@ -1,4 +1,4 @@
-const CACHE_NAME = "fantasy-tune-v68";
+const CACHE_NAME = "fantasy-tune-v69";
 const APP_SHELL = [
   "./",
   "./index.html",
