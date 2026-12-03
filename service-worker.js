@@ -1,4 +1,4 @@
-const CACHE_NAME = "fantasy-tune-v67";
+const CACHE_NAME = "fantasy-tune-v68";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -31,15 +31,15 @@ const APP_SHELL = [
   "./assets/og-image.png",
   "./assets/og-winter-nocturne.jpg",
   "./assets/article-2026-12-01-zou-ba-01.webp",
-  "./assets/article-2026-12-01-zou-ba-rain-02.webp",
+  "./assets/article-2026-12-01-zou-ba-return-02.webp",
   "./assets/article-2026-12-01-zou-ba-rain-03.webp",
-  "./assets/article-2026-12-01-zou-ba-rain-04.webp",
-  "./assets/article-2026-12-01-zou-ba-rain-05.webp",
-  "./assets/article-2026-12-01-zou-ba-rain-06.webp",
-  "./assets/article-2026-12-01-zou-ba-rain-07.webp",
+  "./assets/article-2026-12-01-zou-ba-return-04.webp",
+  "./assets/article-2026-12-01-zou-ba-return-05.webp",
+  "./assets/article-2026-12-01-zou-ba-return-06.webp",
+  "./assets/article-2026-12-01-zou-ba-return-07.webp",
   "./assets/article-2026-12-01-zou-ba-rain-08.webp",
   "./assets/article-2026-12-01-zou-ba-rain-09.webp",
-  "./assets/article-2026-12-01-zou-ba-rain-10.webp",
+  "./assets/article-2026-12-01-zou-ba-return-10.webp",
   "./assets/article-2026-08-01-summer-sea-01.webp",
   "./assets/article-2026-08-23-zhuangzi-01.webp",
   "./assets/article-2026-10-03-my-one-and-only-love-01.webp",
